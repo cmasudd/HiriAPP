@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "269062556669",
+    "project_id": "hiri-b83d8",
+    "storage_bucket": "hiri-b83d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:269062556669:android:6a5b3c5e22bb4d66d6e794",
+        "android_client_info": {
+          "package_name": "com.cmas.hiri"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdpvPKJ5pU434oCcon2KonkW924J_Bj9A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
